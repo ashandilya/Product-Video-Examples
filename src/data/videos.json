@@ -1,0 +1,164 @@
+[
+  {
+    "id": "1",
+    "title": "Notion - The all-in-one workspace for your notes, docs, projects, and team collaboration",
+    "description": "Notion is the all-in-one workspace for your notes, docs, projects, and team collaboration. It's the new way to organize everything.",
+    "youtubeId": "-oj9y9LbvUE",
+    "thumbnail": "https://img.youtube.com/vi/-oj9y9LbvUE/maxresdefault.jpg",
+    "duration": "2:15",
+    "category": "Productivity"
+  },
+  {
+    "id": "2",
+    "title": "Figma - The collaborative interface design tool",
+    "description": "Figma is a collaborative interface design tool that runs in the browser. It's the first interface design tool with real-time collaboration.",
+    "youtubeId": "NmyF83l8Ag0",
+    "thumbnail": "https://img.youtube.com/vi/NmyF83l8Ag0/maxresdefault.jpg",
+    "duration": "3:42",
+    "category": "Design"
+  },
+  {
+    "id": "3",
+    "title": "Slack - Where work happens",
+    "description": "Slack brings team communication and collaboration into one place so you can get more work done, whether you belong to a large enterprise or a small business.",
+    "youtubeId": "FYWdY7THoAY",
+    "thumbnail": "https://img.youtube.com/vi/FYWdY7THoAY/maxresdefault.jpg",
+    "duration": "1:58",
+    "category": "Communication"
+  },
+  {
+    "id": "4",
+    "title": "Zoom - Video conferencing, web conferencing, webinars, screen sharing",
+    "description": "Zoom provides video conferencing and online meeting solutions. Start or join a secure meeting with flawless video and audio, instant screen sharing, and cross-platform instant messaging.",
+    "youtubeId": "zJonIsQKiQo",
+    "thumbnail": "https://img.youtube.com/vi/zJonIsQKiQo/maxresdefault.jpg",
+    "duration": "2:30",
+    "category": "Communication"
+  },
+  {
+    "id": "5",
+    "title": "Canva - Design anything. Publish anywhere.",
+    "description": "Canva is an online design and publishing tool with a mission to empower everyone in the world to design anything and publish anywhere.",
+    "youtubeId": "HlooeA2_hgs",
+    "thumbnail": "https://img.youtube.com/vi/HlooeA2_hgs/maxresdefault.jpg",
+    "duration": "2:45",
+    "category": "Design"
+  },
+  {
+    "id": "6",
+    "title": "Trello - Organize anything, together",
+    "description": "Trello helps teams work more collaboratively and get more done. Trello's boards, lists, and cards enable teams to organize and prioritize projects in a fun, flexible, and rewarding way.",
+    "youtubeId": "UoVHy7gY0AQ",
+    "thumbnail": "https://img.youtube.com/vi/UoVHy7gY0AQ/maxresdefault.jpg",
+    "duration": "2:12",
+    "category": "Productivity"
+  },
+  {
+    "id": "7",
+    "title": "Asana - Work without chaos",
+    "description": "Asana helps teams organize, track, and manage their work. From small projects to strategic initiatives, Asana helps teams coordinate and manage unlimited work to grow faster.",
+    "youtubeId": "zYva9xpVIA4",
+    "thumbnail": "https://img.youtube.com/vi/zYva9xpVIA4/maxresdefault.jpg",
+    "duration": "3:15",
+    "category": "Productivity"
+  },
+  {
+    "id": "8",
+    "title": "Monday.com - The Work OS that powers teams to run processes, projects, and everyday work their way",
+    "description": "Monday.com is a work operating system that powers teams to run processes, projects, and everyday work their way. It's the platform for managing all your team's work in one place.",
+    "youtubeId": "cZic4vHz3IE",
+    "thumbnail": "https://img.youtube.com/vi/cZic4vHz3IE/maxresdefault.jpg",
+    "duration": "2:28",
+    "category": "Productivity"
+  },
+  {
+    "id": "9",
+    "title": "Miro - The visual collaboration platform for every team",
+    "description": "Miro is the visual collaboration platform for every team. With Miro, you can collaborate on a digital whiteboard, create diagrams, and work together in real-time.",
+    "youtubeId": "XwefdJlF-i0",
+    "thumbnail": "https://img.youtube.com/vi/XwefdJlF-i0/maxresdefault.jpg",
+    "duration": "2:55",
+    "category": "Collaboration"
+  },
+  {
+    "id": "10",
+    "title": "Loom - Video messaging for work",
+    "description": "Loom is a video messaging tool that helps you get your message across through instantly shareable videos. With Loom, you can record your camera, microphone, and desktop simultaneously.",
+    "youtubeId": "V0BV8vdXkN4",
+    "thumbnail": "https://img.youtube.com/vi/V0BV8vdXkN4/maxresdefault.jpg",
+    "duration": "1:45",
+    "category": "Communication"
+  },
+  {
+    "id": "11",
+    "title": "Airtable - The database that works like a spreadsheet",
+    "description": "Airtable is a low-code platform for building collaborative apps. It's the database that works like a spreadsheet, giving you the power and flexibility to organize anything.",
+    "youtubeId": "h5QFqYZ3ses",
+    "thumbnail": "https://img.youtube.com/vi/h5QFqYZ3ses/maxresdefault.jpg",
+    "duration": "3:20",
+    "category": "Productivity"
+  },
+  {
+    "id": "12",
+    "title": "ClickUp - One app to replace them all",
+    "description": "ClickUp is the future of work with all your tasks, docs, chats, goals, and more in one place. It's the one app to replace them all.",
+    "youtubeId": "PgA7HDk0QfM",
+    "thumbnail": "https://img.youtube.com/vi/PgA7HDk0QfM/maxresdefault.jpg",
+    "duration": "2:38",
+    "category": "Productivity"
+  },
+  {
+    "id": "13",
+    "title": "Linear - Issue tracking that you'll enjoy using",
+    "description": "Linear helps streamline software projects, sprints, tasks, and bug tracking. It's the issue tracking tool that you'll enjoy using.",
+    "youtubeId": "9eVusDu97BA",
+    "thumbnail": "https://img.youtube.com/vi/9eVusDu97BA/maxresdefault.jpg",
+    "duration": "2:50",
+    "category": "Development"
+  },
+  {
+    "id": "14",
+    "title": "Stripe - Payments infrastructure for the internet",
+    "description": "Stripe provides APIs that web developers can use to integrate payment processing into their websites and mobile applications. It's the payments infrastructure for the internet.",
+    "youtubeId": "Ft3QhSJq2FQ",
+    "thumbnail": "https://img.youtube.com/vi/Ft3QhSJq2FQ/maxresdefault.jpg",
+    "duration": "3:05",
+    "category": "Finance"
+  },
+  {
+    "id": "15",
+    "title": "HubSpot - The CRM platform your whole business will love",
+    "description": "HubSpot is a CRM platform with all the tools and integrations you need for marketing, sales, content management, and customer service. It's the CRM platform your whole business will love.",
+    "youtubeId": "8jBexe6Oz1o",
+    "thumbnail": "https://img.youtube.com/vi/8jBexe6Oz1o/maxresdefault.jpg",
+    "duration": "2:22",
+    "category": "Marketing"
+  },
+  {
+    "id": "16",
+    "title": "Mailchimp - Marketing that drives growth",
+    "description": "Mailchimp is an all-in-one marketing platform that helps you manage and talk to your clients, customers, and other interested parties. It's marketing that drives growth.",
+    "youtubeId": "2T09p6pEcac",
+    "thumbnail": "https://img.youtube.com/vi/2T09p6pEcac/maxresdefault.jpg",
+    "duration": "2:15",
+    "category": "Marketing"
+  },
+  {
+    "id": "17",
+    "title": "Zapier - Automate your work",
+    "description": "Zapier helps you automate workflows by connecting your apps and services. It's the easiest way to automate your work.",
+    "youtubeId": "YfPZFO-iW0",
+    "thumbnail": "https://img.youtube.com/vi/YfPZFO-iW0/maxresdefault.jpg",
+    "duration": "2:48",
+    "category": "Automation"
+  },
+  {
+    "id": "18",
+    "title": "ChatGPT - AI assistant for everyone",
+    "description": "ChatGPT is an AI-powered chatbot that can help with various tasks and conversations. It's an AI assistant for everyone.",
+    "youtubeId": "8uA0vnawzGs",
+    "thumbnail": "https://img.youtube.com/vi/8uA0vnawzGs/maxresdefault.jpg",
+    "duration": "2:18",
+    "category": "AI"
+  }
+]
